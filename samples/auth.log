@@ -1,0 +1,24 @@
+Mar 12 08:01:22 server sshd[1001]: Failed password for root from 45.33.32.156 port 43210 ssh2
+Mar 12 08:01:23 server sshd[1002]: Failed password for root from 45.33.32.156 port 43211 ssh2
+Mar 12 08:01:24 server sshd[1003]: Failed password for root from 45.33.32.156 port 43212 ssh2
+Mar 12 08:01:25 server sshd[1004]: Failed password for root from 45.33.32.156 port 43213 ssh2
+Mar 12 08:01:26 server sshd[1005]: Failed password for root from 45.33.32.156 port 43214 ssh2
+Mar 12 08:01:27 server sshd[1006]: Failed password for root from 45.33.32.156 port 43215 ssh2
+Mar 12 08:01:28 server sshd[1007]: Failed password for admin from 45.33.32.156 port 43216 ssh2
+Mar 12 08:01:29 server sshd[1008]: Failed password for admin from 45.33.32.156 port 43217 ssh2
+Mar 12 08:01:30 server sshd[1009]: Failed password for ubuntu from 45.33.32.156 port 43218 ssh2
+Mar 12 08:01:31 server sshd[1010]: Failed password for ubuntu from 45.33.32.156 port 43219 ssh2
+Mar 12 08:05:10 server sshd[1011]: Accepted password for juanpaez from 192.168.1.5 port 51234 ssh2
+Mar 12 08:05:10 server sshd[1011]: pam_unix(sshd:session): session opened for user juanpaez
+Mar 12 09:14:03 server sshd[1020]: Failed password for root from 198.20.69.74 port 12345 ssh2
+Mar 12 09:14:04 server sshd[1021]: Failed password for root from 198.20.69.74 port 12346 ssh2
+Mar 12 09:14:05 server sshd[1022]: Failed password for root from 198.20.69.74 port 12347 ssh2
+Mar 12 10:32:44 server sshd[1030]: Invalid user postgres from 103.99.0.122 port 55000 ssh2
+Mar 12 10:32:45 server sshd[1031]: Invalid user postgres from 103.99.0.122 port 55001 ssh2
+Mar 12 10:32:46 server sshd[1032]: Invalid user oracle from 103.99.0.122 port 55002 ssh2
+Mar 12 11:00:01 server sshd[1040]: Accepted publickey for deploy from 10.0.0.5 port 22345 ssh2
+Mar 12 14:22:10 server sshd[1050]: Failed password for root from 45.33.32.156 port 44000 ssh2
+Mar 12 14:22:11 server sshd[1051]: Failed password for root from 45.33.32.156 port 44001 ssh2
+Mar 12 14:22:12 server sshd[1052]: Failed password for root from 45.33.32.156 port 44002 ssh2
+Mar 12 14:22:13 server sshd[1053]: Failed password for root from 45.33.32.156 port 44003 ssh2
+Mar 12 14:22:14 server sshd[1054]: Failed password for root from 45.33.32.156 port 44004 ssh2

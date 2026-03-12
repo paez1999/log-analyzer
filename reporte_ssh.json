@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "file": "samples/auth.log",
+    "entries_parsed": 23,
+    "generated_at": "2026-03-12T21:33:40.542054",
+    "total_alerts": 1,
+    "by_severity": {
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0
+    }
+  },
+  "alerts": [
+    {
+      "type": "brute_force_ssh",
+      "severity": "HIGH",
+      "ip": "45.33.32.156",
+      "count": 15,
+      "users_tried": [
+        "root",
+        "admin",
+        "ubuntu"
+      ],
+      "first_seen": "Mar 12 08:01:22",
+      "last_seen": "Mar 12 14:22:14",
+      "description": "Posible fuerza bruta SSH desde 45.33.32.156: 15 intentos fallidos contra usuarios: root, admin, ubuntu"
+    }
+  ]
+}
